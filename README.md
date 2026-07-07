@@ -1,6 +1,6 @@
 # Robot Dog - Mechanical Design
 
-![Robot Dog](robot.png)
+![Robot Dog](Robot%20Dog.png)
 
 This project presents a simple quadruped robot (robot dog) designed to demonstrate basic robotics concepts such as movement, balance, and mechanical structure. The robot uses four legs and a simple walking pattern to achieve stable motion.
 
